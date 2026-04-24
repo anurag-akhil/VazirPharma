@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VazirLife Pharma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f2027, #2c5364);
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { margin: 0; }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .container {
+      padding: 60px 40px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .about, .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      padding: 25px;
+      border-radius: 15px;
+      background: white;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .contact {
+        background: linear-gradient(135deg, #0f2027, #2c5364);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>VazirLife Pharma</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Precision Healthcare, Trusted Care</h2>
+  <p>Backed by renowned expert Dr. R. C. Prasad, VazirLife Pharma delivers high-quality medicines with convenience and trust.</p>
+  <a href="#contact" class="btn">Order Medicines</a>
+</section>
+
+<div class="container" id="about">
+  <h2 class="section-title">About Us</h2>
+  <div class="about">
+    <div class="card">
+      <h3>Trusted Expertise</h3>
+      <p>Supported by Dr. R. C. Prasad, we ensure every product meets high medical standards.</p>
+    </div>
+    <div class="card">
+      <h3>Quality Medicines</h3>
+      <p>We supply verified and authentic medicines for all healthcare needs.</p>
+    </div>
+    <div class="card">
+      <h3>Easy Ordering</h3>
+      <p>Order online or reach out offline through our contact channels.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Online Orders</h3>
+      <p>Place your medicine orders easily from anywhere.</p>
+    </div>
+    <div class="card">
+      <h3>Offline Support</h3>
+      <p>Call or email us for direct assistance and bulk orders.</p>
+    </div>
+    <div class="card">
+      <h3>Prescription Handling</h3>
+      <p>Upload or share prescriptions for accurate medicine delivery.</p>
+    </div>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+  <p><strong>Email:</strong> contact@vazirlife.com</p>
+  <p><strong>Address:</strong> Main Office Address Placeholder, City, State, India</p>
+</section>
+
+<footer>
+  <p>© 2026 VazirLife Pharma. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
